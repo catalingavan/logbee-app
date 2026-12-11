@@ -21,12 +21,12 @@ Installation and configuration guide can be found here: <br/>
 
 ### Latest versions
 
-[logbee.Frontend-v2.2.1](https://github.com/catalingavan/logbee-app/releases/tag/logbee.Frontend-v2.2.1)
+[logbee.Frontend-v3.0.0](https://github.com/catalingavan/logbee-app/releases/tag/logbee.Frontend-v3.0.0)
 
 [logbee.Backend-v3.0.0](https://github.com/catalingavan/logbee-app/releases/tag/logbee.Backend-v3.0.0)
 
 ```none
-docker pull catalingavan/logbee.frontend:2.2.1
+docker pull catalingavan/logbee.frontend:3.0.0
 docker pull catalingavan/logbee.backend:3.0.0
 ```
 
