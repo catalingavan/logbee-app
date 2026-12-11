@@ -7,7 +7,7 @@ The application can be used [online](https://logbee.net) or it can be hosted [on
 
 ## Technology
 
-- Built on .NET8
+- Built on .NET10
 - Can be hosted on Windows or Linux, or run as a [Docker container](Docker/README.md)
 - Configurable storage using MongoDB 8.0 or Azure Cosmos DB (more storage options are under development)
 
